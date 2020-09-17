@@ -215,7 +215,7 @@ Source Location: [Slate/src/_dark.scss](https://github.com/DiscordStyles/Slate/b
 | `--background-modifier-active` | Generally used to indicate an active (clicked) state on items. | Color Codes | `#444d56` |
 | `--background-modifier-selected` | Generally used to indicate a selected state on items. | Color Codes | `var(--accent-solid)` |
 
-### **Interaction**
+### **Syntax Highlighting**
 | Variable| Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
 | `--syntax-blue` | Blue color used in codeblock highlighting. | Color Codes | `#79b8ff` |
@@ -281,7 +281,7 @@ Source Location: [Slate/src/_light.scss](https://github.com/DiscordStyles/Slate/
 | `--background-modifier-active` | Generally used to indicate an active (clicked) state on items. | Color Codes | `#e5e5e5` |
 | `--background-modifier-selected` | Generally used to indicate a selected state on items. | Color Codes | `var(--accent-solid)` |
 
-### **Interaction**
+### **Syntax Highlighting**
 | Variable| Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
 | `--syntax-blue` | Blue color used in codeblock highlighting. | Color Codes | `#79b8ff` |
