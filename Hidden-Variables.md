@@ -160,6 +160,8 @@ _Note: RadialStatus is only used on User popouts and Profile Modals._
 | `--rs-width` | Width of status rings. | CSS Sizing Units | `2px` |
 | `--rs-avatar-shape` | Roundness of status rings. | CSS Roundness Units | `var(--border-radius)` |
 
+---
+
 # Dark mode
 These variables are listed under:
 `.theme-dark,
@@ -176,5 +178,8 @@ Source Location: [Slate/src/_dark.scss](https://github.com/DiscordStyles/Slate/b
 | Variable| Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
 | `--base-border` | Primary border color used throughout the app. | Color Codes | `#141414` |
-| `--base-border` | Primary border color used throughout the app. | Color Codes | `#141414` |
-| `--base-border` | Primary border color used throughout the app. | Color Codes | `#141414` |
+| `--text-normal` | Primary text/icon color used throughout the app. | Color Codes | `#d1d5da` |
+| `--text-muted` | Secondar text/icon color used throughout the app. | Color Codes | `#959da5` |
+| `--text-focus` | Focused text/icon color used throughout the app (use `--white` to contrast primary backgrounds). | Color Codes | `#ffffff` |
+| `--text-link` | Shorthand for `--link-colour`. | Color Codes | `rgb(var(--link-colour));` |
+
