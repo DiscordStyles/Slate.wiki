@@ -165,14 +165,16 @@ These variables are listed under:
 `.theme-dark,
 html.theme-dark #app-mount .theme-light .root-1gCeng,
 html.theme-dark .force-theme.theme-light` 
-in the Slate source code.
+in the Slate source code. The extra class names are due to discord not using dark mode globally and forcing light mode on some components.
 
 ### What are dark mode variables?
 Dark mode variables are the variables that the theme applies only when dark mode is enabled. Here, you will find the main theme-specific coloring on the main app that allows Slate run on both color modes.
 
 Source Location: [Slate/src/_dark.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_dark.scss)
 
-### **Metadata**
+### **Text and Borders**
 | Variable| Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
-| `--slate-version` | Slate version identifier. | Plain Text | `'Slate [version]'` |
+| `--base-border` | Primary border color used throughout the app. | Color Codes | `#141414` |
+| `--base-border` | Primary border color used throughout the app. | Color Codes | `#141414` |
+| `--base-border` | Primary border color used throughout the app. | Color Codes | `#141414` |
