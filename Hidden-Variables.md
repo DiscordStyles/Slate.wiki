@@ -181,5 +181,114 @@ Source Location: [Slate/src/_dark.scss](https://github.com/DiscordStyles/Slate/b
 | `--text-normal` | Primary text/icon color used throughout the app. | Color Codes | `#d1d5da` |
 | `--text-muted` | Secondar text/icon color used throughout the app. | Color Codes | `#959da5` |
 | `--text-focus` | Focused text/icon color used throughout the app (use `--white` to contrast primary backgrounds). | Color Codes | `#ffffff` |
-| `--text-link` | Shorthand for `--link-colour`. | Color Codes | `rgb(var(--link-colour));` |
+| `--text-link` | Shorthand for `--link-colour`. Not placed in _root, since discord has higher a specificity variable of the same name. | Color Codes | `rgb(var(--link-colour));` |
 
+### **Backgrounds**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--background` | Base level 1 general use background color. Used on popouts, modals, channels, etc... | Color Codes | `#24292e` |
+| `--background-light` | Base Level 2 general use background color used to contrast against `--background`. Ligher than lv1. | Color Codes | `#2f363d` |
+| `--background-dark` | Base level 0 general use background color used to contrast against `--background`. Darker than lv1. | Color Codes | `#1d2125` |
+| `--background-alt` | Alternate background used in specific scenarios (such as chat). Lighter than `--background`, but darker than `--background-light`. | Color Codes | `#2a3036` |
+
+### **Guilds**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--guilds-background` | Used mainly for user customization. Applies only to the server container. Equivalent to `--background` with the default palette applied. | Color Codes | `var(--background)` |
+
+### **White**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--white` | Pure white general-use color variable used to contrast against primary (accent or colored) backgrounds. | Color Codes | `#ffffff` |
+
+### **Scrollbars**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--scrollbar-background` | Coloring of scrollbars in their default state. | Color Codes | `rgba(255,255,255,0.1)` |
+| `--scrollbar-background-hover` | Coloring of scrollbars in their hovered state. | Color Codes | `rgba(255,255,255,0.2)` |
+| `--scrollbar-background-active` | Coloring of scrollbars in their active (clicked) state. | Color Codes | `rgba(255,255,255,0.3)` |
+
+### **Interaction**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--background-modifier-hover` | Generally used to indicate a hovered state on items. | Color Codes | `var(--background-light)` |
+| `--background-modifier-active` | Generally used to indicate an active (clicked) state on items. | Color Codes | `#444d56` |
+| `--background-modifier-selected` | Generally used to indicate a selected state on items. | Color Codes | `var(--accent-solid)` |
+
+### **Interaction**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--syntax-blue` | Blue color used in codeblock highlighting. | Color Codes | `#79b8ff` |
+| `--syntax-purple` | Purple color used in codeblock highlighting. | Color Codes | `#b392f0` |
+| `--syntax-grey` | Grey color used in codeblock highlighting. | Color Codes | `#959da5` |
+| `--syntax-grey-alt` | Alternate grey color used in codeblock highlighting. | Color Codes | `#d1d5da` |
+| `--syntax-orange` | Orange color used in codeblock highlighting. | Color Codes | `#ffab70` |
+| `--syntax-green` | Green color used in codeblock highlighting. | Color Codes | `#56b6c2` |
+
+---
+
+# Light Mode
+These variables are listed under:
+`.theme-light,
+html.theme-light #app-mount .theme-light .root-1gCeng,
+html.theme-light .force-theme.theme-light` 
+in the Slate source code. The extra class names are due to discord not using dark mode globally and forcing light mode on some components.
+
+### What are light mode variables?
+Light mode variables are the variables that the theme applies only when light mode is enabled. Here, you will find the main theme-specific coloring on the main app that allows Slate run on both color modes.
+
+Source Location: [Slate/src/_light.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_light.scss)
+
+### **Text and Borders**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--base-border` | Primary border color used throughout the app. | Color Codes | `#e1e4e8` || `--base-border` | Primary border color used throughout the app. | Color Codes | `#e1e4e8` |
+| `--secondary-border` | Secondary border color **exclusive to light mode** used mainly on secondary buttons. | Color Codes | `#d1d5da` |
+| `--text-normal` | Primary text/icon color used throughout the app. | Color Codes | `#24292e` |
+| `--text-muted` | Secondar text/icon color used throughout the app. | Color Codes | `#6a737d` |
+| `--text-focus` | Focused text/icon color used throughout the app (use `--white` to contrast primary backgrounds). | Color Codes | `#000000` |
+| `--text-link` | Shorthand for `--link-colour`. Not placed in _root, since discord has higher a specificity variable of the same name. | Color Codes | `rgb(var(--link-colour));` |
+
+### **Backgrounds**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--background` | Base level 1 general use background color. Used on popouts, modals, channels, etc... | Color Codes | `#f6f8fa` |
+| `--background-light` | Base Level 2 general use background color used to contrast against `--background`. Ligher than lv1. | Color Codes | `#ffffff` |
+| `--background-dark` | Base level 0 general use background color used to contrast against `--background`. Darker than lv1. | Color Codes | `#ffffff` |
+| `--background-alt` | Alternate background used in specific scenarios (such as chat). Lighter than `--background`, but darker than `--background-light`. | Color Codes | `#ebeef1` |
+
+### **Guilds**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--guilds-background` | Used mainly for user customization. Applies only to the server container. Equivalent to `--background` with the default palette applied. | Color Codes | `var(--background)` |
+
+### **White**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--white` | Pure white general-use color variable used to contrast against primary (accent or colored) backgrounds. | Color Codes | `#ffffff` |
+
+### **Scrollbars**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--scrollbar-background` | Coloring of scrollbars in their default state. | Color Codes | `rgba(0,0,0,0.3)` |
+| `--scrollbar-background-hover` | Coloring of scrollbars in their hovered state. | Color Codes | `rgba(0,0,0,0.4)` |
+| `--scrollbar-background-active` | Coloring of scrollbars in their active (clicked) state. | Color Codes | `rgba(0,0,0,0.5)` |
+
+### **Interaction**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--background-modifier-hover` | Generally used to indicate a hovered state on items. | Color Codes | `#f2f2f2` |
+| `--background-modifier-active` | Generally used to indicate an active (clicked) state on items. | Color Codes | `#e5e5e5` |
+| `--background-modifier-selected` | Generally used to indicate a selected state on items. | Color Codes | `var(--accent-solid)` |
+
+### **Interaction**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--syntax-blue` | Blue color used in codeblock highlighting. | Color Codes | `#79b8ff` |
+| `--syntax-purple` | Purple color used in codeblock highlighting. | Color Codes | `#b392f0` |
+| `--syntax-grey` | Grey color used in codeblock highlighting. | Color Codes | `#6a737d` |
+| `--syntax-grey-alt` | Alternate grey color used in codeblock highlighting. | Color Codes | `#24292e` |
+| `--syntax-orange` | Orange color used in codeblock highlighting. | Color Codes | `#ffab70` |
+| `--syntax-green` | Green color used in codeblock highlighting. | Color Codes | `#56b6c2` |
+
+---
