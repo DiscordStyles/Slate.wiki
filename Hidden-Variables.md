@@ -175,7 +175,7 @@ html.theme-dark .force-theme.theme-light`
 in the Slate source code. The extra class names are due to discord not using dark mode globally and forcing light mode on some components.
 
 ### What are dark mode variables?
-Dark mode variables are the variables that the theme applies only when dark mode is enabled. Here, you will find the main theme-specific coloring on the main app that allows Slate run on both color modes.
+Dark mode variables are the variables that the theme applies only when dark mode is enabled. Here, you will find the main theme-specific coloring on the main app that allows Slate to adapt to both color modes.
 
 Source Location: [Slate/src/_dark.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_dark.scss)
 
@@ -240,7 +240,7 @@ html.theme-light .force-theme.theme-light`
 in the Slate source code. The extra class names are due to discord not using dark mode globally and forcing light mode on some components.
 
 ### What are light mode variables?
-Light mode variables are the variables that the theme applies only when light mode is enabled. Here, you will find the main theme-specific coloring on the main app that allows Slate run on both color modes.
+Light mode variables are the variables that the theme applies only when light mode is enabled. Here, you will find the main theme-specific coloring on the main app that allows Slate to adapt to both color modes.
 
 Source Location: [Slate/src/_light.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_light.scss)
 
