@@ -4,9 +4,9 @@ While simply changing accent colors might be satisfactory for some users, many w
 
 ### Variable File Locations
 
-- [Slate/src/_root.scss](https://github.com/Gibbu/BetterDiscord-Themes/blob/master/Slate/src/_root.scss)
-- [Slate/src/_dark.scss](https://github.com/Gibbu/BetterDiscord-Themes/blob/master/Slate/src/_dark.scss)
-- [Slate/src/_light.scss](https://github.com/Gibbu/BetterDiscord-Themes/blob/master/Slate/src/_light.scss)
+- [Slate/src/_root.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_root.scss)
+- [Slate/src/_dark.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_dark.scss)
+- [Slate/src/_light.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_light.scss)
 
 ### Why aren't these listed in the theme file?
 Two reasons:
@@ -15,13 +15,13 @@ Two reasons:
 
 ---
 
-# Hidden Root Variables
+# Root Variables
 These variables are listed under `:root` in the Slate source code.
 
 ### What are root variables?
 Root variables are values that are not affected by theme mode changes. In other words, if you turn on light or dark mode these values will not change. For example, the toolbar will stay dark across modes because it's variables are stored here in `:root`.
 
-Source Location: [Slate/src/_root.scss](https://github.com/Gibbu/BetterDiscord-Themes/blob/master/Slate/src/_root.scss)
+Source Location: [Slate/src/_root.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_root.scss)
 
 ### **Metadata**
 | Variable| Description | Valid Values | Default Value |
@@ -32,7 +32,7 @@ Source Location: [Slate/src/_root.scss](https://github.com/Gibbu/BetterDiscord-T
 | Variable| Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
 | `--border-radius` | Global roundness used on most components. | CSS Roundness Units | `3px` |
-| `--button-border-radius` | Roundness used on [inputs](https://github.com/Gibbu/BetterDiscord-Themes/tree/master/Slate/src/inputs) and smaller components. | CSS Roundness Units | `2px` |
+| `--button-border-radius` | Roundness used on [inputs](https://github.com/DiscordStyles/Slate/blob/master/src/inputs) and smaller components. | CSS Roundness Units | `2px` |
 
 ### **Primary Coloring**
 | Variable| Description | Valid Values | Default Value |
@@ -159,3 +159,20 @@ _Note: RadialStatus is only used on User popouts and Profile Modals._
 | `--rs-large-spacing` | Spacing between status rings and avatar at large scales. | CSS Sizing Units | `0px` |
 | `--rs-width` | Width of status rings. | CSS Sizing Units | `2px` |
 | `--rs-avatar-shape` | Roundness of status rings. | CSS Roundness Units | `var(--border-radius)` |
+
+# Dark mode
+These variables are listed under:
+`.theme-dark,
+html.theme-dark #app-mount .theme-light .root-1gCeng,
+html.theme-dark .force-theme.theme-light` 
+in the Slate source code.
+
+### What are dark mode variables?
+Dark mode variables are the variables that the theme applies only when dark mode is enabled. Here, you will find the main theme-specific coloring on the main app that allows Slate run on both color modes.
+
+Source Location: [Slate/src/_dark.scss](https://github.com/DiscordStyles/Slate/blob/master/src/_dark.scss)
+
+### **Metadata**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--slate-version` | Slate version identifier. | Plain Text | `'Slate [version]'` |
