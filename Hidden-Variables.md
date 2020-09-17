@@ -107,6 +107,11 @@ _Reducing these values too much may render the UI unusable._
 | `--toolbar-background-alt` | Alternate (Lighter) background used mainly in the titlebar. | Color Codes | `#24292e` |
 | `--toolbar-border` | Border color used in the toolbar. | Color Codes | `#141414` |
 
+### **Inputs**
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--input-height` | Determines the height inputs such as buttons, textareas, etc... | CSS Sizing Units | `25px` |
+
 ### **List Items**
 | Variable| Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
