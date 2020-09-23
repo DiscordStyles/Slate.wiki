@@ -33,6 +33,8 @@ Source Location: [Slate/src/_root.scss](https://github.com/DiscordStyles/Slate/b
 | ----- | --- | ---- | --- |
 | `--border-radius` | Global roundness used on most components. | CSS Roundness Units | `3px` |
 | `--button-border-radius` | Roundness used on [inputs](https://github.com/DiscordStyles/Slate/blob/master/src/inputs) and smaller components. | CSS Roundness Units | `2px` |
+| `--avatar-radius` | Roundness for avatars | CSS Roundness Units | `calc(var(--border-radius) / 2)` |
+| `--server-radius` | Roundness for server icons | CSS Roundness Units | `var(--border-radius)` |
 
 ### **Primary Coloring**
 | Variable| Description | Valid Values | Default Value |
@@ -164,6 +166,11 @@ _Note: RadialStatus is only used on User popouts and Profile Modals._
 | `--rs-large-spacing` | Spacing between status rings and avatar at large scales. | CSS Sizing Units | `0px` |
 | `--rs-width` | Width of status rings. | CSS Sizing Units | `2px` |
 | `--rs-avatar-shape` | Roundness of status rings. | CSS Roundness Units | `var(--border-radius)` |
+
+### **Other variables**
+| Variable | Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--cursor` | Display a cursor when hovering over elements | CSS Cursor property | `default` |
 
 ---
 
