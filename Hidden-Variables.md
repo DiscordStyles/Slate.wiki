@@ -27,6 +27,7 @@ Source Location: [Slate/src/_root.scss](https://github.com/DiscordStyles/Slate/b
 | Variable| Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
 | `--slate-version` | Slate version identifier. | Plain Text | `'Slate [version]'` |
+| `--slate-palette` | Specifies the active palette in the Appearance tab. | Plain Text | `'Primer'` |
 
 ### **Roundness**
 | Variable| Description | Valid Values | Default Value |
@@ -155,7 +156,6 @@ _Reducing these values too much may render the UI unusable._
 | `--status-purple` | Color used to indicate streaming or neutral actions. | RGB Color Codes | `89, 54, 149` |
 | `--status-grey` | Color used to indicate indeterminate actions. | RGB Color Codes | `117, 128, 142` |
 | `--discord-pink` | Discord's pink color used in premium branding and server boosts. | RGB Color Codes | `255, 115, 250` |
-| `--discord-blurple` | Discord's blurple color used in premium branding. | RGB Color Codes | `114, 137, 218` |
 
 ### **RadialStatus**
 
@@ -170,7 +170,7 @@ _Note: RadialStatus is only used on User popouts and Profile Modals._
 ### **Other variables**
 | Variable | Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
-| `--cursor` | Display a cursor when hovering over elements | CSS Cursor property | `default` |
+| `--cursor` | Cursor used when hovering over clickable items. | CSS Cursor property | `default` |
 
 ---
 
