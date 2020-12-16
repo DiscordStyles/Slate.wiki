@@ -191,7 +191,7 @@ Source Location: [Slate/src/_dark.scss](https://github.com/DiscordStyles/Slate/b
 | ----- | --- | ---- | --- |
 | `--base-border` | Primary border color used throughout the app. | Color Codes | `#141414` |
 | `--text-normal` | Primary text/icon color used throughout the app. | Color Codes | `#d1d5da` |
-| `--text-muted` | Secondar text/icon color used throughout the app. | Color Codes | `#959da5` |
+| `--text-muted` | Secondary text/icon color used throughout the app. | Color Codes | `#959da5` |
 | `--text-focus` | Focused text/icon color used throughout the app (use `--white` to contrast primary backgrounds). | Color Codes | `#ffffff` |
 | `--text-link` | Shorthand for `--link-colour`. Not placed in _root, since discord has higher a specificity variable of the same name. | Color Codes | `rgb(var(--link-colour));` |
 
@@ -257,7 +257,7 @@ Source Location: [Slate/src/_light.scss](https://github.com/DiscordStyles/Slate/
 | `--base-border` | Primary border color used throughout the app. | Color Codes | `#e1e4e8` || `--base-border` | Primary border color used throughout the app. | Color Codes | `#e1e4e8` |
 | `--secondary-border` | Secondary border color **exclusive to light mode** used mainly on secondary buttons. | Color Codes | `#d1d5da` |
 | `--text-normal` | Primary text/icon color used throughout the app. | Color Codes | `#24292e` |
-| `--text-muted` | Secondar text/icon color used throughout the app. | Color Codes | `#6a737d` |
+| `--text-muted` | Secondary text/icon color used throughout the app. | Color Codes | `#6a737d` |
 | `--text-focus` | Focused text/icon color used throughout the app (use `--white` to contrast primary backgrounds). | Color Codes | `#000000` |
 | `--text-link` | Shorthand for `--link-colour`. Not placed in _root, since discord has higher a specificity variable of the same name. | Color Codes | `rgb(var(--link-colour));` |
 
