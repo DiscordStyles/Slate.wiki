@@ -80,6 +80,14 @@ _Reducing these values too much may render the UI unusable._
 | `--line-height` | Normal line height scale. | CSS Line Height Units | `1.5` |
 | `--line-height-sm` | Small line height scale. | CSS Line Height Units | `1` |
 
+### Chat sizing
+| Variable| Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--chat-font-size` | Used for: Message text and username. | CSS Sizing Units | `var(--font-size)` |
+| `--chat-font-size-sm` | Used for: Codeblocks | CSS Sizing Units | `var(--font-size-sm)` |
+| `--chat-font-size-xsm` | Used for: Timestamps | CSS Sizing Units | `var(--font-size-xsm)` |
+| `--chat-avatar-size` | Used for: Avatar | CSS Sizing Units | `var(--avatar-size)` |
+
 ### **Font Weights**
 | Variable| Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
@@ -156,16 +164,6 @@ _Reducing these values too much may render the UI unusable._
 | `--status-purple` | Color used to indicate streaming or neutral actions. | RGB Color Codes | `89, 54, 149` |
 | `--status-grey` | Color used to indicate indeterminate actions. | RGB Color Codes | `117, 128, 142` |
 | `--discord-pink` | Discord's pink color used in premium branding and server boosts. | RGB Color Codes | `255, 115, 250` |
-
-### **RadialStatus**
-
-_Note: RadialStatus is only used on User popouts and Profile Modals._
-| Variable| Description | Valid Values | Default Value |
-| ----- | --- | ---- | --- |
-| `--rs-small-spacing` | Spacing between status rings and avatar at small scales. | CSS Sizing Units | `0px` |
-| `--rs-large-spacing` | Spacing between status rings and avatar at large scales. | CSS Sizing Units | `0px` |
-| `--rs-width` | Width of status rings. | CSS Sizing Units | `2px` |
-| `--rs-avatar-shape` | Roundness of status rings. | CSS Roundness Units | `var(--border-radius)` |
 
 ### **Other variables**
 | Variable | Description | Valid Values | Default Value |
