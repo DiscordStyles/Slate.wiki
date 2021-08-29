@@ -165,6 +165,14 @@ _Reducing these values too much may render the UI unusable._
 | `--status-grey` | Color used to indicate indeterminate actions. | RGB Color Codes | `117, 128, 142` |
 | `--discord-pink` | Discord's pink color used in premium branding and server boosts. | RGB Color Codes | `255, 115, 250` |
 
+### **Settings modal variables**
+| Variable | Description | Valid Values | Default Value |
+| ----- | --- | ---- | --- |
+| `--settings-min-height` | The minimum height for the settings modals. | CSS Sizing Units | `450px` |
+| `--settings-max-height` | The maximum height for the settings modals. | CSS Sizing Units | `650px` |
+| `--settings-min-width` | The minimum width for the settings modals. | CSS Sizing Units | `960px` |
+| `--settings-max-width` | The maximum width for the settings modals. | CSS Sizing Units | `960px` |
+
 ### **Other variables**
 | Variable | Description | Valid Values | Default Value |
 | ----- | --- | ---- | --- |
